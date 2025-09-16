@@ -1,0 +1,5 @@
+openai==1.12.0
+requests==2.31.0
+jsonschema==4.21.1
+jupyter==1.0.0
+ipython==8.12.3
