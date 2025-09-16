@@ -32,7 +32,7 @@ try:
     GROQ_BASE_URL = Config.GROQ_BASE_URL
 except ImportError:
     # Fallback for standalone usage
-    GROQ_API_KEY = os.getenv('GROQ_API_KEY', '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')
+    GROQ_API_KEY = os.getenv('GROQ_API_KEY', 'gsk_GGVN**************************************TI')
     GROQ_BASE_URL = "https://api.groq.com/openai/v1"
 
 # Initialize OpenAI client for Groq
